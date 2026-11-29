@@ -36,6 +36,7 @@ C++ (DSA) | Python (ML/AI Projects)
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
 ## Hash Table
 |  |
@@ -44,6 +45,7 @@ C++ (DSA) | Python (ML/AI Projects)
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
 ## Sorting
 |  |
@@ -57,4 +59,8 @@ C++ (DSA) | Python (ML/AI Projects)
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
