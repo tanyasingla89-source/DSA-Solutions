@@ -30,3 +30,31 @@ C++ (DSA) | Python (ML/AI Projects)
 ## 📊 Stats
 ✅ 11 topics completed
 📈 Following Striver's A2Z Sheet
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/tanyasingla89-source/DSA-Solutions/tree/master/0169-majority-element) |
+<!---LeetCode Topics End-->
